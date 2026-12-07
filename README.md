@@ -29,6 +29,7 @@ Mon but est d’apprendre à :
 Je suis preneur de toute aide ou conseil !  
 Vous pouvez :
 - Créer une branche dédiée et ouvrir une pull request vers la branche principale pour proposer une modification.
+- Après validation, fusionner la pull request dans la branche principale pour intégrer la modification.
 - Ouvrir une **[issue](https://github.com/sinedyla/algo/issues)** pour poser une question ou signaler un problème
 - Faire une **[pull request](https://github.com/sinedyla/algo/pulls)** si vous voulez corriger ou ajouter quelque chose
 - Partager vos conseils ou bonnes pratiques dans les discussions
